@@ -1,0 +1,17 @@
+# Example exclude file -- one pattern per line, passed with `restic backup --exclude-file=...`
+# Pattern syntax: https://restic.readthedocs.io/en/stable/040_backup.html#excluding-files
+
+# Any OS
+**/.cache
+**/node_modules
+**/*.tmp
+**/Trash
+
+# Windows
+**/AppData/Local/Temp
+**/AppData/Local/Microsoft/Windows/INetCache
+# $$ = a literal $ (restic expands environment variables in this file)
+**/$$RECYCLE.BIN
+pagefile.sys
+hiberfil.sys
+swapfile.sys
